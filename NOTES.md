@@ -7,3 +7,8 @@ Working notes for Html-Css-Card-.
 
 ### 2022-09-06
 - Land the write path so the same input no longer produces two different results.
+
+### 2022-09-09
+- Rewrite the state reset so the narrow case stops going through the wide path.
+- Hoist the error message so a failure names the thing that actually failed.
+- Unify the test fixture so the message is written once and read by everyone.
