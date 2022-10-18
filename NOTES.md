@@ -12,3 +12,6 @@ Working notes for Html-Css-Card-.
 - Rewrite the state reset so the narrow case stops going through the wide path.
 - Hoist the error message so a failure names the thing that actually failed.
 - Unify the test fixture so the message is written once and read by everyone.
+
+### 2022-10-18
+- Harden the write path so a stale cache cannot outlive its source.
