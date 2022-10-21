@@ -15,3 +15,7 @@ Working notes for Html-Css-Card-.
 
 ### 2022-10-18
 - Harden the write path so a stale cache cannot outlive its source.
+
+### 2022-10-21
+- Guard the state reset so the two paths can no longer disagree.
+- Fix the graceful shutdown so the ordering holds across runs.
