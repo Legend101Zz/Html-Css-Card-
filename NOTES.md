@@ -19,3 +19,6 @@ Working notes for Html-Css-Card-.
 ### 2022-10-21
 - Guard the state reset so the two paths can no longer disagree.
 - Fix the graceful shutdown so the ordering holds across runs.
+
+### 2023-02-28
+- Tighten the file watcher so a truncated input is rejected rather than silently accepted.
