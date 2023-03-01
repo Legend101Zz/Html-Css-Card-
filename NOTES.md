@@ -22,3 +22,8 @@ Working notes for Html-Css-Card-.
 
 ### 2023-02-28
 - Tighten the file watcher so a truncated input is rejected rather than silently accepted.
+
+### 2023-03-01
+- Hoist the cache key so the narrow case stops going through the wide path.
+- Unify the environment variable so a truncated input is rejected rather than silently accepted.
+- Tighten the state reset so the narrow case stops going through the wide path.
