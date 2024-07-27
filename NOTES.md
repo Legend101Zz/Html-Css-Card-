@@ -27,3 +27,6 @@ Working notes for Html-Css-Card-.
 - Hoist the cache key so the narrow case stops going through the wide path.
 - Unify the environment variable so a truncated input is rejected rather than silently accepted.
 - Tighten the state reset so the narrow case stops going through the wide path.
+
+### 2024-07-27
+- Rewrite the cache key so the narrow case stops going through the wide path.
