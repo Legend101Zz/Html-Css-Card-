@@ -30,3 +30,8 @@ Working notes for Html-Css-Card-.
 
 ### 2024-07-27
 - Rewrite the cache key so the narrow case stops going through the wide path.
+
+### 2024-07-31
+- Pin the test fixture so the message is written once and read by everyone.
+- Instrument the cache key so a truncated input is rejected rather than silently accepted.
+- Refactor the null check so a truncated input is rejected rather than silently accepted.
