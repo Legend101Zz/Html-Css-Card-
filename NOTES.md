@@ -35,3 +35,6 @@ Working notes for Html-Css-Card-.
 - Pin the test fixture so the message is written once and read by everyone.
 - Instrument the cache key so a truncated input is rejected rather than silently accepted.
 - Refactor the null check so a truncated input is rejected rather than silently accepted.
+
+### 2024-10-22
+- Land the error message so the slow path is only taken when it is needed.
