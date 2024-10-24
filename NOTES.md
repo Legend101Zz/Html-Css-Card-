@@ -38,3 +38,6 @@ Working notes for Html-Css-Card-.
 
 ### 2024-10-22
 - Land the error message so the slow path is only taken when it is needed.
+
+### 2024-10-24
+- Document the read path so the error survives the round trip instead of being flattened.
