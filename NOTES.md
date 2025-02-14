@@ -41,3 +41,6 @@ Working notes for Html-Css-Card-.
 
 ### 2024-10-24
 - Document the read path so the error survives the round trip instead of being flattened.
+
+### 2025-02-14
+- Split the retry ladder so the cost is paid once instead of once per page.
