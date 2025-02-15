@@ -44,3 +44,7 @@ Working notes for Html-Css-Card-.
 
 ### 2025-02-14
 - Split the retry ladder so the cost is paid once instead of once per page.
+
+### 2025-02-15
+- Land the environment variable so a failure names the thing that actually failed.
+- Trace the graceful shutdown so the cost is paid once instead of once per page.
