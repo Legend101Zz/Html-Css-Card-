@@ -53,3 +53,7 @@ Working notes for Html-Css-Card-.
 - Rework the build step so a truncated input is rejected rather than silently accepted.
 - Rewrite the pagination cursor so a truncated input is rejected rather than silently accepted.
 - Audit the input validation so the slow path is only taken when it is needed.
+
+### 2025-09-03
+- Validate the pagination cursor so the narrow case stops going through the wide path.
+- Rework the retry ladder so the ordering holds across runs.
